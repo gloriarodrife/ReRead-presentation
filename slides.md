@@ -5,6 +5,7 @@ title: ReRead — Campus Used Textbook Marketplace
 info: |
   ## ReRead
   Web Programming Group Project — SUNY Westchester Community College
+  20-Minute Final Presentation
 class: text-center
 highlighter: shiki
 drawings:
@@ -21,284 +22,202 @@ mdc: true
 
 ### A Campus Marketplace for Secondhand College Textbooks
 
-<div class="mt-8 text-sm opacity-80">
-  Built by <strong>Jose Lopez</strong> &amp; <strong>Gloria Rodriguez Fernandez</strong>
+<div class="mt-6 text-sm opacity-85">
+  <strong>Jose Lopez</strong> &amp; <strong>Gloria Rodriguez Fernandez</strong>
 </div>
-
-<div class="pt-10">
-  <span @click="$slidev.nav.next" class="px-4 py-2 rounded-full cursor-pointer text-sm font-semibold" style="background: #66734e; color: #fcfaf5;">
-    Start Presentation <carbon:arrow-right class="inline ml-1"/>
-  </span>
-</div>
-
-<!--
-Welcome! Today we're presenting ReRead, a web application we built to help college students buy and sell secondhand textbooks on campus.
--->
 
 ---
-layout: two-cols
-layoutClass: gap-8
----
 
-<span class="reread-badge reread-badge-terra mb-3">01 • The Problem</span>
+<span class="reread-badge reread-badge-terra mb-3">Overview</span>
 
-# Textbooks Are Expensive & Hard to Exchange
+# What is <span class="reread-olive">Re</span><span class="reread-accent">Read</span>?
 
-<v-clicks>
+<div class="space-y-4 mt-6">
 
-- **High cost:** New college textbooks often cost hundreds of dollars per semester.
-- **Short lifespan:** Many books are used for just 15 weeks and then sit on a shelf.
-- **Fragmented resale:** Students rely on scattered group chats, bulletin boards, or generic marketplaces with no course context.
-- **No campus focus:** Generic platforms don't organize listings by **WCC subjects**, edition, or condition.
-
-</v-clicks>
-
-::right::
-
-<div class="mt-12 reread-card-olive">
-  <h3 class="font-bold text-lg mb-2 reread-olive">Our Goal</h3>
-  <p class="text-sm leading-relaxed">
-    Give students a <strong>simple, organized, campus-focused</strong> web platform to list, browse, request, and exchange used textbooks directly with peers.
-  </p>
-</div>
-
-<div class="mt-4 reread-card">
-  <div class="text-xs uppercase tracking-wider opacity-70 mb-1">Target Experience</div>
-  <div class="text-sm font-medium">
-    Browse by WCC Subject → Inspect Book &amp; Seller → Request &amp; Message → Complete Exchange
+<div class="reread-card-olive flex items-center gap-4 border-l-4 border-[#66734e]">
+  <div class="text-3xl">🔍</div>
+  <div>
+    <div class="font-bold text-base reread-olive">Search &amp; Filter Used Textbooks</div>
+    <div class="text-sm opacity-85">Easily find secondhand college books by subject, title, or price.</div>
   </div>
 </div>
 
+<div class="reread-card flex items-center gap-4 border-l-4 border-[#b85d38] bg-[#f6e7df]">
+  <div class="text-3xl">🎓</div>
+  <div>
+    <div class="font-bold text-base reread-accent">Built for WCC Students</div>
+    <div class="text-sm opacity-85">A campus-focused marketplace connecting SUNY Westchester Community College students.</div>
+  </div>
+</div>
+
+<div class="reread-card flex items-center gap-4 border-l-4 border-[#66734e]">
+  <div class="text-3xl">💬</div>
+  <div>
+    <div class="font-bold text-base reread-olive">Chat &amp; Trade Directly</div>
+    <div class="text-sm opacity-85">Message the buyer or seller right in the app to agree on and complete the trade.</div>
+  </div>
+</div>
+
+</div>
+
 ---
-layout: default
----
 
-<span class="reread-badge mb-3">02 • Solution Overview</span>
+<span class="reread-badge mb-3">Tech Stack</span>
 
-# Meet ReRead
-
-A full-stack web application designed around the student textbook lifecycle.
+# Technologies <span class="reread-accent">We Used</span>
 
 <div class="grid grid-cols-3 gap-5 mt-6">
 
-<div v-click class="reread-card">
-  <div class="text-2xl mb-2">📚</div>
-  <h3 class="font-bold text-base mb-1">Organized Catalog</h3>
-  <p class="text-xs leading-relaxed opacity-85">
-    Listings include ISBN-10/13, edition, condition, price, stock, and WCC subject tags so students find the exact book they need.
-  </p>
-</div>
-
-<div v-click class="reread-card">
-  <div class="text-2xl mb-2">🤝</div>
-  <h3 class="font-bold text-base mb-1">Request &amp; Approval Flow</h3>
-  <p class="text-xs leading-relaxed opacity-85">
-    Buyers submit book requests; sellers review, accept, or reject requests right from their profile dashboard.
-  </p>
-</div>
-
-<div v-click class="reread-card">
-  <div class="text-2xl mb-2">💬</div>
-  <h3 class="font-bold text-base mb-1">Built-in Messaging</h3>
-  <p class="text-xs leading-relaxed opacity-85">
-    Direct buyer–seller messaging tied to specific book listings to coordinate campus pickup safely.
-  </p>
-</div>
-
-</div>
-
----
-layout: default
----
-
-<span class="reread-badge mb-3">03 • Tech Stack</span>
-
-# Architecture & Technologies
-
-<div class="grid grid-cols-2 gap-6 mt-5">
-
-<div class="reread-card">
-  <h3 class="font-bold text-base mb-3 reread-olive">Frontend (SPA)</h3>
-  <ul class="text-sm space-y-2">
-    <li><strong>React 19</strong> + <strong>Vite 6</strong> for fast development and bundling</li>
-    <li><strong>React Router v7</strong> for client-side routing (<code>/</code>, <code>/books/:id</code>, <code>/profile</code>, <code>/users/:id</code>)</li>
-    <li><strong>Custom CSS</strong> with a warm paper, olive &amp; terracotta editorial palette</li>
-    <li><strong>Vite Proxy</strong> forwarding <code>/api/*</code> to the PHP backend</li>
+<div class="reread-card-olive border-t-4 border-[#66734e]">
+  <div class="text-2xl mb-1">🎨</div>
+  <h3 class="font-bold text-base mb-3 reread-olive">Frontend</h3>
+  <ul class="text-sm space-y-2 list-disc ml-4">
+    <li><strong>React</strong></li>
+    <li><strong>React Router</strong></li>
+    <li><strong>Vite</strong></li>
+    <li><strong>JavaScript</strong></li>
+    <li><strong>CSS</strong></li>
   </ul>
 </div>
 
-<div class="reread-card">
-  <h3 class="font-bold text-base mb-3 reread-accent">Backend &amp; Database</h3>
-  <ul class="text-sm space-y-2">
-    <li><strong>PHP (Strict Types)</strong> JSON REST-style API endpoints</li>
-    <li><strong>MySQL</strong> hosted on WCC Tophat via <strong>PDO</strong> (<code>utf8mb4</code>)</li>
-    <li><strong>Session-based Auth</strong> with <code>password_hash</code> / <code>password_verify</code></li>
-    <li><strong>Environment Config</strong> via <code>env.php</code> &amp; <code>.env</code></li>
+<div class="reread-card border-t-4 border-[#b85d38] bg-[#f6e7df]">
+  <div class="text-2xl mb-1">⚙️</div>
+  <h3 class="font-bold text-base mb-2 reread-accent">Backend</h3>
+  <ul class="text-sm space-y-2 list-disc ml-4 mb-4">
+    <li><strong>PHP</strong></li>
+  </ul>
+  <h3 class="font-bold text-base mb-2 reread-accent">Database</h3>
+  <ul class="text-sm space-y-2 list-disc ml-4">
+    <li><strong>MariaDB</strong></li>
+  </ul>
+</div>
+
+<div class="reread-card border-t-4 border-[#66734e]">
+  <div class="text-2xl mb-1">🛠️</div>
+  <h3 class="font-bold text-base mb-3 reread-olive">Tooling &amp; Workflow</h3>
+  <ul class="text-xs space-y-2 list-disc ml-4">
+    <li><strong>Git &amp; GitHub</strong> (PRs &amp; branches)</li>
+    <li><strong>Visual Studio Code </strong></li>
+    <li><strong>Browser DevTools</strong></li>
+    <li><strong>Slidev</strong> (for this presentation!)</li>
   </ul>
 </div>
 
 </div>
 
-<div class="mt-5 reread-card-olive text-xs flex items-center justify-between">
-  <span><strong>Dev Flow:</strong> SSH Tunnel (<code>13306 → 3306</code>) → PHP Built-in Server (<code>:8000</code>) → Vite Dev Server</span>
-  <span class="font-semibold reread-olive">Clean separation of concerns</span>
+<div class="mt-6 reread-card-olive text-sm text-center font-medium">
+  <span class="reread-olive font-bold">React + Vite</span> <span class="mx-2">➔</span> <span class="reread-accent font-bold">PHP</span> <span class="mx-2">➔</span> <span class="reread-olive font-bold">MariaDB</span>
 </div>
 
 ---
-layout: default
----
 
-<span class="reread-badge mb-3">04 • System Architecture</span>
+<span class="reread-badge reread-badge-terra mb-3">Workflow</span>
 
-# How Frontend, API & Database Connect
+# How We <span class="reread-olive">Worked</span>
 
-```mermaid
-flowchart LR
-  U["Student Browser"] --> R["React 19 + React Router"]
-  R -->|"fetch /api/* (credentials: include)"| P["PHP API Endpoints"]
-  P -->|"PDO Prepared Statements"| DB[("MySQL Database\n(WCC Tophat)")]
-
-  subgraph API["api/ Endpoints"]
-    A1["login.php / register.php"]
-    A2["books.php"]
-    A3["book_requests.php"]
-    A4["messages.php"]
-    A5["profile.php / seller.php"]
-  end
-
-  P --- API
-```
-
-<div class="mt-4 text-xs opacity-80 text-center">
-  Every database query uses PDO prepared statements and server-side session checks (<code>$_SESSION['user_id']</code>) for protected actions.
+<div class="reread-card-olive mt-3 mb-4 text-sm flex items-center gap-3">
+  <span class="text-xl">🔀</span>
+  <span>We collaborated using <strong>Git &amp; GitHub</strong> — organizing tasks in <strong>GitHub Projects</strong> and reviewing features through <strong>Pull Requests</strong>.</span>
 </div>
 
----
-layout: two-cols
-layoutClass: gap-6
----
+<div class="grid grid-cols-2 gap-5">
 
-<span class="reread-badge mb-3">05 • Core Features</span>
-
-# Student & Seller Experience
-
-<v-clicks>
-
-- **Browse & Filter (`Home`):** Search textbooks and filter across WCC academic subjects.
-- **Book Details (`BookDetail`):** View ISBN-13/10, edition, publisher, condition, stock, and seller link.
-- **Seller Profiles (`SellerProfile`):** View a seller's bio, university, and active listings.
-- **Profile Dashboard (`Profile`):**
-  - `MyPurchases` & `MySales`
-  - `BookRequests` (Accept / Reject)
-  - `Messages` (Conversation threads)
-  - `ProfileSettings` (Bio & notifications)
-
-</v-clicks>
-
-::right::
-
-<div class="mt-10 reread-card">
-  <div class="text-xs uppercase tracking-wider opacity-70 mb-2">API Endpoints</div>
-
-| Endpoint | Responsibility |
-| :--- | :--- |
-| `books.php` | Catalog, details, purchases &amp; sales |
-| `book_requests.php` | Create, accept &amp; reject requests |
-| `messages.php` | Buyer–seller chat threads |
-| `profile.php` | Authenticated user settings |
-| `seller.php` | Public seller info &amp; listings |
-| `login.php` / `register.php` | Session auth &amp; registration |
-
+<div class="reread-card border-t-4 border-[#66734e] p-3">
+  <div class="font-bold text-sm reread-olive mb-2">Pull Requests (Code Review)</div>
+  <img src="/images/github-pr.jpg" alt="GitHub Pull Request example" class="rounded-lg border border-[#e4dfd2] bg-white w-full h-56 object-contain shadow-sm" />
 </div>
 
----
-layout: default
----
-
-<span class="reread-badge reread-badge-terra mb-3">06 • Security & Data Integrity</span>
-
-# Engineering Practices Applied
-
-<div class="grid grid-cols-2 gap-5 mt-6">
-
-<div v-click class="reread-card">
-  <h3 class="font-bold text-sm mb-2 reread-olive">Authentication &amp; Sessions</h3>
-  <p class="text-xs leading-relaxed opacity-85">
-    Passwords are hashed with PHP's <code>password_hash()</code> and verified with <code>password_verify()</code>. Protected endpoints validate <code>$_SESSION['user_id']</code> and return HTTP <code>401</code> when unauthenticated.
-  </p>
-</div>
-
-<div v-click class="reread-card">
-  <h3 class="font-bold text-sm mb-2 reread-olive">SQL Injection Prevention</h3>
-  <p class="text-xs leading-relaxed opacity-85">
-    All database queries use PDO prepared statements with bound parameters and strict integer validation (<code>filter_var(..., FILTER_VALIDATE_INT)</code>).
-  </p>
-</div>
-
-<div v-click class="reread-card">
-  <h3 class="font-bold text-sm mb-2 reread-accent">Input &amp; Method Validation</h3>
-  <p class="text-xs leading-relaxed opacity-85">
-    Endpoints enforce HTTP methods (<code>GET</code>, <code>POST</code>, <code>PATCH</code>), validate email formats and password length (8+ chars), and return structured JSON errors.
-  </p>
-</div>
-
-<div v-click class="reread-card">
-  <h3 class="font-bold text-sm mb-2 reread-accent">Environment Separation</h3>
-  <p class="text-xs leading-relaxed opacity-85">
-    Database credentials live in <code>api/.env</code> (excluded from Git), with <code>api/.env.example</code> documenting the required configuration.
-  </p>
+<div class="reread-card border-t-4 border-[#b85d38] bg-[#f6e7df] p-3">
+  <div class="font-bold text-sm reread-accent mb-2">GitHub Projects (Task Board)</div>
+  <img src="/images/github-projects.png" alt="GitHub Projects board" class="rounded-lg border border-[#e4dfd2] bg-white w-full h-56 object-contain shadow-sm" />
 </div>
 
 </div>
 
 ---
-layout: default
+
+<span class="reread-badge reread-badge-terra mb-3">Challenges</span>
+
+# Challenges <span class="reread-accent">We Faced</span>
+
+<div class="grid grid-cols-3 gap-5 mt-6">
+
+<div v-click="1" class="reread-card-olive border-t-4 border-[#66734e]">
+  <h3 class="font-bold text-base mb-3 reread-olive">Jose 👨🏽‍💻</h3>
+  <ul class="text-sm space-y-2 list-disc ml-4">
+    <li>Challenge 1 <em>(TBD)</em></li>
+    <li>Challenge 2 <em>(TBD)</em></li>
+    <li>Challenge 3 <em>(TBD)</em></li>
+    <li>Challenge 4 <em>(TBD)</em></li>
+    <li>Challenge 5 <em>(TBD)</em></li>
+  </ul>
+</div>
+
+<div v-click="2" class="reread-card border-t-4 border-[#b85d38] bg-[#f6e7df]">
+  <h3 class="font-bold text-base mb-3 reread-accent">Gloria 👩🏽‍💻</h3>
+  <ul class="text-sm space-y-2.5 list-disc ml-4">
+    <li><strong>Tophat &amp; Remote DB:</strong> Deploying to WCC Tophat and connecting to the database from home without a local DB.</li>
+    <li><strong>PHP:</strong> Never used it before (I don't love it 😅) </li>
+    <li><strong>Perfectionist:</strong> Hard to let go, though Jose adapted really well!</li>
+  </ul>
+</div>
+
+<div v-click="3" class="reread-card border-t-4 border-[#66734e] flex flex-col">
+  <h3 class="font-bold text-base mb-3 reread-olive">As a Team 🤝🏽</h3>
+  <div class="flex-1 flex flex-col items-center justify-center">
+    <img src="/images/team-challenge.jpg" alt="Team challenge" class="w-28 h-28 rounded-full object-cover border-2 border-[#66734e] shadow-sm" />
+    <div v-click="4" class="mt-3 text-xs font-bold reread-accent bg-[#f6e7df] px-3 py-1.5 rounded-full border border-[#b85d38]">
+      We're joking, we love you ❤️
+    </div>
+  </div>
+</div>
+
+</div>
+
 ---
 
-<span class="reread-badge mb-3">07 • Future Roadmap</span>
+<span class="reread-badge mb-3">Future</span>
 
-# What's Next for ReRead?
+# If We Had <span class="reread-olive">One Additional Month...</span>
 
 <div class="grid grid-cols-3 gap-5 mt-8">
 
-<div v-click class="reread-card">
-  <div class="text-lg font-bold reread-olive mb-2">1. ISBN Auto-Fill</div>
-  <p class="text-xs leading-relaxed opacity-85">
-    Fetch book title, author, edition, and cover image automatically when a student enters an ISBN.
+<div v-click="1" class="reread-card-olive border-t-4 border-[#66734e]">
+  <div class="text-3xl mb-2">💳</div>
+  <div class="text-base font-bold reread-olive mb-2">In-App Payments</div>
+  <p class="text-sm leading-relaxed opacity-85">
+    Add online payment integration directly on our website for safer and easier purchases.
   </p>
 </div>
 
-<div v-click class="reread-card">
-  <div class="text-lg font-bold reread-olive mb-2">2. Campus Verification</div>
-  <p class="text-xs leading-relaxed opacity-85">
-    Restrict or badge accounts with verified <code>.edu</code> college email addresses for extra trust.
+<div v-click="2" class="reread-card border-t-4 border-[#b85d38] bg-[#f6e7df]">
+  <div class="text-3xl mb-2">🌍</div>
+  <div class="text-base font-bold reread-accent mb-2">Beyond WCC</div>
+  <p class="text-sm leading-relaxed opacity-85">
+    Expand the platform so students and readers outside the community college can also buy and sell.
   </p>
 </div>
 
-<div v-click class="reread-card">
-  <div class="text-lg font-bold reread-olive mb-2">3. Image Uploads</div>
-  <p class="text-xs leading-relaxed opacity-85">
-    Allow sellers to upload photos of the actual book condition directly from their phone.
+<div v-click="3" class="reread-card border-t-4 border-[#66734e]">
+  <div class="text-3xl mb-2">📚</div>
+  <div class="text-base font-bold reread-olive mb-2">New Book Sections</div>
+  <p class="text-sm leading-relaxed opacity-85">
+    Add categories for general reading books, fiction, and children's books.
   </p>
 </div>
 
 </div>
 
 ---
-layout: center
-class: text-center
----
 
-# Thank You!
+<div class="h-full flex flex-col items-center justify-center text-center">
 
-### Questions &amp; Live Demo
+# <span class="reread-olive">Thank You!</span> ✨
 
-<div class="mt-6 reread-card inline-block text-left text-sm">
-  <div><strong>Project:</strong> ReRead — Secondhand College Textbook Marketplace</div>
-  <div><strong>Team:</strong> Jose Lopez &amp; Gloria Rodriguez Fernandez</div>
-  <div><strong>Stack:</strong> React 19 • Vite • React Router • PHP • MySQL</div>
+<h3 class="mt-2 text-xl font-semibold reread-accent">Any questions?</h3>
+
+<div class="mt-5 flex justify-center">
+  <img src="/images/dog-questions.png" alt="Any questions?" class="h-25 object-contain drop-shadow-md" />
 </div>
 
-<div class="mt-8 text-xs opacity-70">
-  Built with Slidev • SUNY Westchester Community College
 </div>
