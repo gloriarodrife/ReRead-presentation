@@ -1,0 +1,15 @@
+{
+  "name": "reread-presentation",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "slidev --open",
+    "build": "slidev build",
+    "build:gh": "slidev build --base /ReRead-presentation/",
+    "export": "slidev export"
+  },
+  "dependencies": {
+    "@slidev/cli": "^53.3.0",
+    "@slidev/theme-seriph": "latest"
+  }
+}
