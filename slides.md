@@ -99,6 +99,7 @@ mdc: true
     <li><strong>Git &amp; GitHub</strong> (PRs &amp; branches)</li>
     <li><strong>Visual Studio Code </strong></li>
     <li><strong>Browser DevTools</strong></li>
+    <li><strong>Workbench</strong></li>
     <li><strong>Slidev</strong> (for this presentation!)</li>
   </ul>
 </div>
@@ -121,7 +122,6 @@ mdc: true
 </div>
 
 <div class="grid grid-cols-2 gap-5">
-
 <div class="reread-card border-t-4 border-[#66734e] p-3">
   <div class="font-bold text-sm reread-olive mb-2">Pull Requests (Code Review)</div>
   <img src="/images/github-pr.jpg" alt="GitHub Pull Request example" class="rounded-lg border border-[#e4dfd2] bg-white w-full h-56 object-contain shadow-sm" />
@@ -145,7 +145,7 @@ mdc: true
 <div v-click="1" class="reread-card-olive border-t-4 border-[#66734e]">
   <h3 class="font-bold text-base mb-3 reread-olive">Jose 👨🏽‍💻</h3>
   <ul class="text-sm space-y-2 list-disc ml-4">
-    <li>Challenge 1 <em>(TBD)</em></li>
+     <li><strong>Git & Github:</strong> Never used it before </li>
     <li>Challenge 2 <em>(TBD)</em></li>
     <li>Challenge 3 <em>(TBD)</em></li>
     <li>Challenge 4 <em>(TBD)</em></li>
