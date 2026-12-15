@@ -136,6 +136,58 @@ mdc: true
 
 ---
 
+<span class="reread-badge reread-badge-olive mb-3">Architecture</span>
+
+# Project <span class="reread-olive">Structure</span>
+
+<div class="grid grid-cols-12 gap-5 mt-3 items-start">
+
+<div class="col-span-5 reread-card border-t-4 border-[#66734e] p-3.5">
+  <div class="font-bold text-xs reread-olive mb-2">Repository Layout</div>
+  <pre class="text-[10.5px] leading-tight font-mono bg-[#faf8f3] p-2.5 rounded border border-[#e4dfd2]">ReRead/
+├── .gitignore
+├── api/
+│   ├── db.php &amp; env.php
+│   ├── books.php / book_requests.php
+│   ├── login.php / register.php / ...
+│   ├── profile.php / seller.php
+│   ├── messages.php / upload_cover.php
+│   └── index.php
+├── client/
+│   ├── index.html &amp; vite.config.js
+│   ├── package.json
+│   └── src/
+│       ├── App.jsx &amp; main.jsx
+│       ├── components/ (Navbar, BookCard, ...)
+│       ├── pages/ (Home, BookDetail, ...)
+│       ├── services/api.js
+│       ├── constants/subjects.js
+│       └── styles/ (global.css, ...)
+└── images/ (book covers)</pre>
+</div>
+
+<div class="col-span-7 flex flex-col gap-4">
+
+<div class="reread-card border-t-4 border-[#b85d38] bg-[#f6e7df] p-5">
+  <h3 class="font-bold text-base mb-3 reread-accent">📁 Single Repo</h3>
+  <ul class="text-sm space-y-3 list-disc ml-4">
+    <li><strong><code>api/</code> (PHP + MariaDB):</strong> REST endpoints returning JSON (auth, books, requests, messages, profile, image uploads) + <code>.env</code> / PDO connection.</li>
+    <li><strong><code>client/</code> (React + Vite):</strong> SPA frontend with a Vite dev proxy forwarding <code>/api</code> requests to PHP.</li>
+    <li><strong><code>images/</code>:</strong> Stores uploaded textbook cover photos.</li>
+  </ul>
+</div>
+
+<div class="reread-card-olive text-sm flex items-center gap-3 p-3.5">
+  <span class="text-xl">💡</span>
+  <span>Clean structure = faster collaboration.</span>
+</div>
+
+</div>
+
+</div>
+
+---
+
 <span class="reread-badge reread-badge-terra mb-3">Challenges</span>
 
 # Challenges <span class="reread-accent">We Faced</span>
