@@ -23,7 +23,7 @@ mdc: true
 ### A Campus Marketplace for Secondhand College Textbooks
 
 <div class="mt-6 text-sm opacity-85">
-  <strong>Jose Lopez</strong> &amp; <strong>Gloria Rodriguez Fernandez</strong>
+  <strong>Jose Lopez Encalada</strong> &amp; <strong>Gloria Rodriguez Fernandez</strong>
 </div>
 
 ---
@@ -124,12 +124,12 @@ mdc: true
 <div class="grid grid-cols-2 gap-5">
 <div class="reread-card border-t-4 border-[#66734e] p-3">
   <div class="font-bold text-sm reread-olive mb-2">Pull Requests (Code Review)</div>
-  <img src="/images/github-pr.jpg" alt="GitHub Pull Request example" class="rounded-lg border border-[#e4dfd2] bg-white w-full h-56 object-contain shadow-sm" />
+  <img src="/images/github-pr.png" alt="GitHub Pull Request example" class="rounded-lg border border-[#e4dfd2] bg-white w-full h-56 object-contain shadow-sm" />
 </div>
 
 <div class="reread-card border-t-4 border-[#b85d38] bg-[#f6e7df] p-3">
   <div class="font-bold text-sm reread-accent mb-2">GitHub Projects (Task Board)</div>
-  <img src="/images/github-projects.png" alt="GitHub Projects board" class="rounded-lg border border-[#e4dfd2] bg-white w-full h-56 object-contain shadow-sm" />
+  <img src="/images/github-project.png" alt="GitHub Projects board" class="rounded-lg border border-[#e4dfd2] bg-white w-full h-56 object-contain shadow-sm" />
 </div>
 
 </div>
@@ -196,12 +196,11 @@ mdc: true
 
 <div v-click="1" class="reread-card-olive border-t-4 border-[#66734e]">
   <h3 class="font-bold text-base mb-3 reread-olive">Jose 👨🏽‍💻</h3>
-  <ul class="text-sm space-y-2 list-disc ml-4">
-     <li><strong>Git & Github:</strong> Never used it before </li>
-    <li>Challenge 2 <em>(TBD)</em></li>
-    <li>Challenge 3 <em>(TBD)</em></li>
-    <li>Challenge 4 <em>(TBD)</em></li>
-    <li>Challenge 5 <em>(TBD)</em></li>
+  <ul class="text-sm space-y-2.5 list-disc ml-4">
+    <li><strong>Version Control &amp; Team Collaboration (GitHub):</strong> First time using Git &amp; PRs.</li>
+    <li><strong>Development vs. Production Build Pipeline</strong></li>
+    <li><strong>Database Transactions</strong></li>
+    <li><strong>Input Validation</strong></li>
   </ul>
 </div>
 
